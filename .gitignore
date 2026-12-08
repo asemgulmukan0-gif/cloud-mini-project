@@ -4,3 +4,5 @@ _pycache_/
 .pyc
 .db
 .db-
+
+/tasks.db
