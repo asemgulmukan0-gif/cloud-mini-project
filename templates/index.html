@@ -124,11 +124,11 @@
                 {{ task.title }}
             {% endif %}
 
-            <a class="done" href="/done/{{ loop.index0 }}">
+            <a class="done" href="/done/{{ task.id }}">
                 Орындалды
             </a>
 
-            <a class="delete" href="/delete/{{ loop.index0 }}">
+            <a class="delete" href="/delete/{{ task.id }}">
                 Жою
             </a>
         </li>
